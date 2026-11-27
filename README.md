@@ -82,7 +82,7 @@ firebase deploy --only functions:default:FUNCTION_NAME
 |---|---|---|
 | **Abdulbaset Saleh** | [@iamasshs](https://github.com/iamasshs) | Driver app, AI integration across all sections, and the Firebase backend (Cloud Functions, Firestore, security) |
 | **Hamad Hadi** | [@vvssc9-rgb](https://github.com/vvssc9-rgb) | Web admin dashboard |
-| **Ali Al-Harthi** | [@i3cybr](https://github.com/i3cybr) | Parent app |
+| **Ali Al-Harthi** | [@i3cybr](https://github.com/i3cybr) | Parent app and Firebase Authintication|
 
 ---
 
