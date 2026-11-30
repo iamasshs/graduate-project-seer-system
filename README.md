@@ -62,11 +62,7 @@ flutter analyze
 npm --prefix functions run lint
 ```
 
-Deploy Cloud Functions **one function at a time**, never all at once:
 
-```bash
-firebase deploy --only functions:default:FUNCTION_NAME
-```
 
 ## Security Highlights
 
@@ -81,7 +77,7 @@ firebase deploy --only functions:default:FUNCTION_NAME
 | Member | GitHub | Contribution |
 |---|---|---|
 | **Abdulbaset Saleh** | [@iamasshs](https://github.com/iamasshs) | Driver app, AI integration across all sections, and the Firebase backend (Cloud Functions, Firestore, security) |
-| **Hamad Hadi** | [@vvssc9-rgb](https://github.com/vvssc9-rgb) | Web admin dashboard |
+| **Hamad Hadi** | [@vvssc9-rgb](https://github.com/vvssc9-rgb) | Web admin dashboard|
 | **Ali Al-Harthi** | [@i3cybr](https://github.com/i3cybr) | Parent app and Firebase Authintication|
 
 ---
