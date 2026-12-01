@@ -77,8 +77,8 @@ npm --prefix functions run lint
 | Member | GitHub | Contribution |
 |---|---|---|
 | **Abdulbaset Saleh** | [@iamasshs](https://github.com/iamasshs) | Driver app, AI integration across all sections, and the Firebase backend (Cloud Functions, Firestore, security) |
-| **Hamad Hadi** | [@vvssc9-rgb](https://github.com/vvssc9-rgb) | Web admin dashboard|
-| **Ali Al-Harthi** | [@i3cybr](https://github.com/i3cybr) | Parent app and Firebase Authintication|
+| **Hamad Hadi** | [@vvssc9-rgb](https://github.com/vvssc9-rgb) | Web admin dashboard and simulating gps, bracelet and adding them to Web admin dashboard|
+| **Ali Al-Harthi** | [@i3cybr](https://github.com/i3cybr) | Parent app and Firebase Authintication, as well as log in screen for all sections|
 
 ---
 
